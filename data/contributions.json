@@ -1,42 +1,7 @@
 {
   "username": "Kabeer-Scaler",
-  "generated_at": "2026-12-05T15:40:24+00:00",
+  "generated_at": "2026-12-06T15:42:10+00:00",
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 2,
-      "count": 8
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -1854,15 +1819,20 @@
     },
     {
       "date": "2026-12-05",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-06",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total_contributions": 370,
+    "total_contributions": 363,
     "active_days": 154,
-    "tracked_days": 371,
-    "current_streak": 3,
+    "tracked_days": 365,
+    "current_streak": 4,
     "longest_streak": 122,
     "best_day": {
       "date": "2026-04-26",
@@ -1870,8 +1840,7 @@
     },
     "busiest_month": "Apr 2026",
     "monthly_totals": {
-      "Nov 2025": 0,
-      "Dec 2025": 10,
+      "Dec 2025": 2,
       "Jan 2026": 25,
       "Feb 2026": 5,
       "Mar 2026": 9,
@@ -1883,11 +1852,11 @@
       "Sep 2026": 34,
       "Oct 2026": 60,
       "Nov 2026": 38,
-      "Dec 2026": 3
+      "Dec 2026": 4
     },
     "range": {
-      "from": "2025-11-30",
-      "to": "2026-12-05"
+      "from": "2025-12-07",
+      "to": "2026-12-06"
     }
   }
 }
